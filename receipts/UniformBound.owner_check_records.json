@@ -1,0 +1,37 @@
+{
+ "schema": "JACOBS_OWNER_CHECK_RECORDS_v1",
+ "written_utc": "2026-11-13T07:24:10Z",
+ "owner": "dispatch_organ declaration_check on the node (chaos_ns_r206), admitted by chaos_substrate_chain.admit_entries; builder-authored admissions, not CHAOS output",
+ "rows": [
+  {
+   "declaration": "Jacobs.bounded_on_compact_of_locally_bounded",
+   "pid": "JACOBS_SUPPORT::Jacobs.bounded_on_compact_of_locally_bounded",
+   "statement_class": "VERIFIED",
+   "evidence_order": "WO-R369-JACOBS-UB-bounded_on_compact_of_locally_bounded",
+   "job_id": "dc.dc.wo-r369-jacobs-ub-bounded_on_compact_of_locally_bounded.r369_hand_written_clean_source_node_checked",
+   "dispatch_verdict": "ACCEPTED_STANDARD_AXIOMS",
+   "dispatched_source": "C:\\CHAOS_PRODUCTION_COMPLETE\\OPERATIONAL_CRYSTALS\\CHAOSSTATE\\dispatch_sources\\R369_jacobs\\R369_UniformBound.lean",
+   "dispatched_source_bytes": 4183,
+   "dispatched_source_byte_equal_to_this_module": true,
+   "provenance_label": "BUILDER_AUTHORED_ADMISSION_R369"
+  },
+  {
+   "declaration": "Jacobs.uniform_bound_schema",
+   "pid": "JACOBS_SUPPORT::Jacobs.uniform_bound_schema",
+   "statement_class": "VERIFIED",
+   "evidence_order": "WO-R369-JACOBS-UB-uniform_bound_schema",
+   "job_id": "dc.dc.wo-r369-jacobs-ub-uniform_bound_schema.r369_hand_written_clean_source_node_checked",
+   "dispatch_verdict": "ACCEPTED_STANDARD_AXIOMS",
+   "dispatched_source": "C:\\CHAOS_PRODUCTION_COMPLETE\\OPERATIONAL_CRYSTALS\\CHAOSSTATE\\dispatch_sources\\R369_jacobs\\R369_UniformBound.lean",
+   "dispatched_source_bytes": 4183,
+   "dispatched_source_byte_equal_to_this_module": true,
+   "provenance_label": "BUILDER_AUTHORED_ADMISSION_R369"
+  }
+ ],
+ "exact_byte_module_checks": [],
+ "declarations_covered_by_owner_check_on_these_exact_bytes": [
+  "Jacobs.bounded_on_compact_of_locally_bounded",
+  "Jacobs.uniform_bound_schema"
+ ],
+ "declarations_not_covered": []
+}
