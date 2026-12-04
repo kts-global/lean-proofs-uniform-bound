@@ -1,0 +1,21 @@
+{
+ "schema": "VERIFIED_THEOREMS_ENTRY_JACOBS_v1",
+ "entry": "JACOBS-UniformBound",
+ "module": "Jacobs.UniformBound",
+ "written_utc": "2026-11-13T07:24:10Z",
+ "epistemic_state": "KERNEL_VERIFIED",
+ "state_basis": "KERNEL_VERIFIED only where the owner's declaration_check ran on these exact bytes and the axiom census is standard; otherwise LIBRARY_VERIFIED (built, census run, owner check on different bytes)",
+ "authorship_label": "BUILDER_AUTHORED library/support; never CHAOS-originated (Alpha Prime ruling 1.1, standing rule 5)",
+ "attribution": "Layer 1 source mathematics: Terence Tao, arXiv:0710.1604 and Charles L. Fefferman (Clay, 2000); Layer 2 declarations: Tim Jacobs, KTS Global, namespace Jacobs",
+ "k_coordinate": "NOT_PLACED: the geometry owner places it; no coordinate is typed here",
+ "source_files": [
+  "lean4/UniformBound.lean"
+ ],
+ "receipts": [
+  "receipts/UniformBound.environment_record.json",
+  "receipts/UniformBound.axioms_receipt.json",
+  "receipts/UniformBound.owner_check_records.json"
+ ],
+ "estate_copy_kept": null,
+ "honest_boundary": "These are conditional reductions and an abstract schema. They add NO regularity result for Navier-Stokes: the hypotheses (ShortBound, hcomp, hloc and the BIND_ assembly names) are not discharged by anything here. Public release is Tim-first."
+}
