@@ -1,0 +1,36 @@
+{
+ "schema": "CHAOS_REVERIFICATION_RECEIPT_v1.0",
+ "census_command": "#print axioms <fully_qualified_name> after import Jacobs.UniformBound, node scratch, rc 0, no error and no sorryAx line [rec CHAOSSTATE/R369_jacobs/node_axioms_and_env.txt]",
+ "project_root": "/home/ktsadmin/chaos_ns_r332",
+ "lean_version": "leanprover/lean4:v4.34.1",
+ "written_utc": "2026-11-13T07:24:10Z",
+ "append_only": true,
+ "declarations": [
+  {
+   "verification_id": "VID-R369-Jacobs.bounded_on_compact_of_locally_bounded",
+   "declaration_name": "Jacobs.bounded_on_compact_of_locally_bounded",
+   "kernel_status": "PASS",
+   "kernel_rc": 0,
+   "sorry_ax_present": false,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_free": false
+  },
+  {
+   "verification_id": "VID-R369-Jacobs.uniform_bound_schema",
+   "declaration_name": "Jacobs.uniform_bound_schema",
+   "kernel_status": "PASS",
+   "kernel_rc": 0,
+   "sorry_ax_present": false,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_free": false
+  }
+ ]
+}
