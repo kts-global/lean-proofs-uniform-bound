@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it."
+title: "Jacobs.UniformBound: An Abstract Compactness-to-Uniform-Bound Schema in Lean"
+type: software
+authors:
+  - family-names: "Jacobs"
+    given-names: "Tim"
+    affiliation: "KTS Global"
+    orcid: "https://orcid.org/0009-0008-7130-1448"
+repository-code: "https://github.com/kts-global/lean-proofs-uniform-bound"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: Apache-2.0
+abstract: "Two abstract Lean results: a local-to-global boundedness theorem for a bound-monotone predicate on a compact set, and a schema producing a monotone bound from compact admissible sublevels and local boundedness. Accompanying records report successful declaration checks, axiom dependencies on propext, Classical.choice and Quot.sound, and no reported sorryAx. The results are conditional on explicitly stated hypotheses; this release does not establish application-specific compactness or local boundedness and adds no Navier-Stokes regularity result."
+keywords:
+  - Lean 4
+  - formal verification
+  - compactness
+  - local boundedness
+  - uniform bounds
+  - topology
+  - formalized mathematics
+  - reproducible research
+references:
+  - type: article
+    title: "A quantitative formulation of the global regularity problem for the periodic Navier-Stokes equation"
+    authors:
+      - family-names: "Tao"
+        given-names: "Terence"
+    year: 2007
+    doi: "10.48550/arXiv.0710.1604"
