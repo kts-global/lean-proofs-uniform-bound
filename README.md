@@ -31,5 +31,8 @@ Builder-authored support infrastructure (Tim Jacobs, KTS Global, namespace `Jaco
 ## Notes
 `entry.json` is the supplied manifest, unmodified; it lists the source as `lean4/UniformBound.lean`, which in this package is `Jacobs/UniformBound.lean`.
 
+## Citation
+Version DOI (v1.0.0): https://doi.org/10.5281/zenodo.24816446. Concept DOI (all versions): https://doi.org/10.5281/zenodo.24816445. The v1.0.0 tag and Zenodo archive contain the commit before this metadata-only update.
+
 ## Licence
 Apache-2.0, see `LICENSE` and `NOTICE`.

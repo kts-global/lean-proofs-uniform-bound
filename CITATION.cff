@@ -9,6 +9,11 @@ authors:
     orcid: "https://orcid.org/0009-0008-7130-1448"
 repository-code: "https://github.com/kts-global/lean-proofs-uniform-bound"
 version: "1.0.0"
+doi: "10.5281/zenodo.24816446"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24816445"
+    description: "Concept DOI (all versions)"
 date-released: "2026-12-04"
 license: Apache-2.0
 abstract: "Two abstract Lean results: a local-to-global boundedness theorem for a bound-monotone predicate on a compact set, and a schema producing a monotone bound from compact admissible sublevels and local boundedness. Accompanying records report successful declaration checks, axiom dependencies on propext, Classical.choice and Quot.sound, and no reported sorryAx. The results are conditional on explicitly stated hypotheses; this release does not establish application-specific compactness or local boundedness and adds no Navier-Stokes regularity result."
