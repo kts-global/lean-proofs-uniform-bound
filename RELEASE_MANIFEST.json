@@ -1,0 +1,84 @@
+{
+ "package": "lean-proofs-uniform-bound",
+ "version": "1.0.0",
+ "module": "Jacobs.UniformBound",
+ "declarations": [
+  "Jacobs.bounded_on_compact_of_locally_bounded",
+  "Jacobs.uniform_bound_schema"
+ ],
+ "toolchain": "leanprover/lean4:v4.34.1",
+ "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+ "dependencies": [
+  {
+   "name": "mathlib",
+   "url": "https://github.com/leanprover-community/mathlib4.git",
+   "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+  },
+  {
+   "name": "plausible",
+   "url": "https://github.com/leanprover-community/plausible",
+   "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c"
+  },
+  {
+   "name": "LeanSearchClient",
+   "url": "https://github.com/leanprover-community/LeanSearchClient",
+   "rev": "ddf04cf3949fa556442341e87d47f9f6e6074707"
+  },
+  {
+   "name": "importGraph",
+   "url": "https://github.com/leanprover-community/import-graph",
+   "rev": "e928b72544873815af278d38681b31c0293588e3"
+  },
+  {
+   "name": "proofwidgets",
+   "url": "https://github.com/leanprover-community/ProofWidgets4",
+   "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  {
+   "name": "aesop",
+   "url": "https://github.com/leanprover-community/aesop",
+   "rev": "355695d523e41d0554926416cba2a2b3544fbbc9"
+  },
+  {
+   "name": "Qq",
+   "url": "https://github.com/leanprover-community/quote4",
+   "rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259"
+  },
+  {
+   "name": "batteries",
+   "url": "https://github.com/leanprover-community/batteries",
+   "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2"
+  },
+  {
+   "name": "Cli",
+   "url": "https://github.com/leanprover/lean4-cli",
+   "rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+  }
+ ],
+ "source_sha256": "65912b326e6f2b9f317acd68085fa26e00dfd3a657c4b906ca7f0c902eb71d89",
+ "source_bytes": 4183,
+ "integrity_note": "sha256 values are file-byte integrity checks only; they do not establish mathematical truth. A newly computed hash does not independently verify the historical byte-equality claim in the owner-check record.",
+ "verification": {
+  "historical": "receipts/ (supplied, 2026-11-13)",
+  "fresh": "evidence/ (2026-12-04): lake build exit 0; axiom census exit 0; propext, Classical.choice, Quot.sound; no sorryAx"
+ },
+ "files": {
+  "CITATION.cff": "2ba8a124cbba7ff6c7160c033597fd3e6ddb9626e4d9f727bc84a69da3f894af",
+  "Jacobs.lean": "516688889672888638afd9b60fccb29347245ca00d459f3196cf21012085a9ab",
+  "Jacobs/UniformBound.lean": "65912b326e6f2b9f317acd68085fa26e00dfd3a657c4b906ca7f0c902eb71d89",
+  "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "NOTICE": "a796f1484cc546ffb2316ffa7b6d1670d1997e0906bbd43d7dec29294fb87bc4",
+  "README.md": "71333c5522aec0db0b66cae8d61d11289de6294beb91533b556c0a25fda9ec4d",
+  "entry.json": "3ab5067c76ff8f1150f12ba41b223f94b6f1f4e9a3bf2c26076fcb0ff911b798",
+  "evidence/Census.lean": "b1333310f19ddb4cb1905e613c1568717c17bae77a738d93b1760dc799782f71",
+  "evidence/axiom_census.txt": "2ff5665e2e6f934bd5daad4d708417680bf539e3fa9fbb9dac26ad01bb545c9b",
+  "evidence/build.log": "8ac9f1db951f2e2cf81e9a8e51f1ea7aafd9bc1206c6c9e54a447f4fcbdf699c",
+  "evidence/versions.txt": "b0c91da586d0e4bf67cdb3ffd0fbcffc0f80db7a86886b316a01b484fbb25592",
+  "lake-manifest.json": "143b0252d76f0246a6c282796e4007bd9d7b0d045c7012714d8c021aa8ec841f",
+  "lakefile.toml": "5f6a68688d1a2cd7b866ec78554275c09fa4740b3f1dee4d2dbd8b7b1eb3c61c",
+  "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+  "receipts/UniformBound.axioms_receipt.json": "f1d9b411dd6a5c48cd3f7ef8db9f89bf9c8031f84fc43dd0231d79f52dddd0eb",
+  "receipts/UniformBound.environment_record.json": "d117edbdd1dbfe321839924c4f3c972c5f29798d488afdfabf20c9f866bf4aec",
+  "receipts/UniformBound.owner_check_records.json": "04439577c3bd8c13d64abaacb1d6e9867fadb4fd7dce83517505cf6057f8a56d"
+ }
+}
