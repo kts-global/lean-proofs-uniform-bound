@@ -1,0 +1,45 @@
+{
+ "schema": "JACOBS_ENVIRONMENT_RECORD_v1",
+ "written_utc": "2026-11-13T07:24:10Z",
+ "module": "Jacobs.UniformBound",
+ "source_bytes": 4183,
+ "source_copy": "D:\\KQAS_NATIVE\\chaos_proofs\\ChaosProofs\\Jacobs\\UniformBound.lean",
+ "node": "michael-server",
+ "node_project": "/home/ktsadmin/chaos_ns_r332",
+ "node_module_path": "Jacobs/UniformBound.lean",
+ "toolchain": "leanprover/lean4:v4.34.1",
+ "lean_version_output": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+ "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+ "mathlib_rev_equals_canonical": true,
+ "other_pins_differ_from_canonical": [
+  "plausible",
+  "aesop",
+  "Qq",
+  "LeanSearchClient",
+  "importGraph"
+ ],
+ "batteries_equals_canonical": true,
+ "LEAN_PATH": [
+  "/home/ktsadmin/chaos_ns_r332/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/aesop/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/batteries/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/Cli/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/importGraph/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/mathlib/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/plausible/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/proofwidgets/.lake/build/lib/lean",
+  "/home/ktsadmin/chaos_ns_r332/.lake/packages/Qq/.lake/build/lib/lean"
+ ],
+ "invocation": "direct lean on a scratch file importing the built module, no lake, scratch dir ~/r369_scratch/j1",
+ "imports": [
+  "import Mathlib"
+ ],
+ "resolves_under_canonical_chaos_proofs": {
+  "Mathlib": true,
+  "ClayStatement.Fefferman": "file present",
+  "TaoShortBound.Tao_S547_filled": "file NOT present under D:/KQAS_NATIVE/chaos_proofs (depth 4 search)",
+  "no_lake_build_run_there": true
+ },
+ "built_olean": "built in ~/chaos_ns_r332 on 2026-11-11 (R318 10:02, Gen2 14:49); UniformBound placed by place_module 2026-11-11T12:31:04Z under the R335 ruling (R335_ub_placement.json)"
+}
